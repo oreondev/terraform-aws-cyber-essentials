@@ -19,6 +19,11 @@ Cyber Essentials is the UK government-backed certification most UK suppliers are
 
 What Terraform cannot do (MFA in IAM Identity Center, separate admin accounts, documenting firewall rules, anti-malware on Windows, application allow listing on Linux) is in [docs/control-map.md](docs/control-map.md) and in the `manual_steps` output.
 
+## Registries
+
+- Terraform Registry: [oreondev/cyber-essentials/aws](https://registry.terraform.io/modules/oreondev/cyber-essentials/aws)
+- OpenTofu Registry: [oreondev/cyber-essentials/aws](https://search.opentofu.org/module/oreondev/cyber-essentials/aws)
+
 ## Usage
 
 ```hcl
@@ -55,4 +60,4 @@ UK customers increasingly ask suppliers for Cyber Essentials, and the cloud acco
 
 ## Licence
 
-Apache 2.0. Built by [Oreon IT](https://www.oreonit.com).
+MIT. See [LICENSE](LICENSE). Built by [Oreon IT](https://www.oreonit.com).
